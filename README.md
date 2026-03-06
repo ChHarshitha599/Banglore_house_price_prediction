@@ -21,3 +21,5 @@ streamlit run command
 ```
 streamlit run file.py
 ```
+## Live link
+[Banglore House Price Prediction](https://banglorehousepriceprediction-9peizqqdkagdgwuxvjrgzt.streamlit.app/)
